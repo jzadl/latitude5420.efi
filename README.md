@@ -57,8 +57,12 @@
 ## ⚠️ Notes
 
 *: The included serial, MLB, UUID, and ROM are jokes. Replace them if you need iMessage, FaceTime, or purchase history.
+
 *: Do NOT re-apply OCLP Wi-Fi or Audio root patches. This setup uses the native Wi-Fi stack plus SimpleHDA.
+
 *: Before a macOS update, remove `-btleadv` from boot-args, reboot once, then restore it. BTLEAdvFixup patches `bluetoothd` in memory.
+
+**Install [This PKG](https://github.com/b00t0x/WhateverXe-Graphics/releases) to have Full Qe/Ci and Metal**
 
 ---
 
